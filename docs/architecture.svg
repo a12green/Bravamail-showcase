@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 800" role="img" aria-labelledby="t d">
+<title id="t">Bravamail architecture</title>
+<desc id="d">Import arrows between the Bravamail UI and backend packages, the SQLite stores they read or write, and the external services they connect to (Google, CalDAV, ICS, IMAP, SMTP, macOS Keychain, AI providers, ClickUp API, WKD key servers, Google Messages web). Generated from docs/architecture.py, which checks each drawn arrow against the code.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker></defs>
+<style>text{font-family:-apple-system,Helvetica,Arial,sans-serif}.t{font-size:14px;font-weight:600;fill:#0f172a}.s{font-size:11px;fill:#475569}.e{stroke:#475569;stroke-width:1.4;fill:none;marker-end:url(#arr)}.e2{stroke:#475569;stroke-width:1.4;fill:none;marker-start:url(#arr);marker-end:url(#arr)}.lbl{font-size:10px;fill:#64748b}@media (prefers-color-scheme: dark){.t{fill:#e2e8f0}.s{fill:#94a3b8}.e,.e2{stroke:#94a3b8}.lbl{fill:#94a3b8}}</style>
+<rect width="1300" height="800" fill="none"/>
+<path class="e" d="M650.0,56.0 L650.0,78.0"/>
+<path class="e" d="M88.0,130.0 L88.0,156.0"/>
+<path class="e" d="M238.0,130.0 L238.0,156.0"/>
+<path class="e" d="M388.0,130.0 L388.0,156.0"/>
+<path class="e" d="M538.0,130.0 L538.0,156.0"/>
+<path class="e" d="M688.0,130.0 L688.0,156.0"/>
+<path class="e" d="M838.0,130.0 L838.0,156.0"/>
+<path class="e" d="M988.0,130.0 L988.0,156.0"/>
+<path class="e" d="M166.0,130.0 L166.0,224.0 L88.0,224.0 L88.0,290.0"/>
+<path class="e" d="M309.0,130.0 L309.0,230.0 L238.0,230.0 L238.0,290.0"/>
+<path class="e" d="M466.0,130.0 L466.0,236.0 L388.0,236.0 L388.0,290.0"/>
+<path class="e" d="M616.0,130.0 L616.0,242.0 L538.0,242.0 L538.0,290.0"/>
+<path class="e" d="M766.0,130.0 L766.0,248.0 L688.0,248.0 L688.0,290.0"/>
+<path class="e" d="M916.0,130.0 L916.0,254.0 L838.0,254.0 L838.0,290.0"/>
+<path class="e" d="M1066.0,130.0 L1066.0,260.0 L988.0,260.0 L988.0,290.0"/>
+<path class="e" d="M1082.0,156.0 L1082.0,146.0 L144.0,146.0 L144.0,156.0"/>
+<path class="e" d="M1082.0,156.0 L1082.0,140.0 L444.0,140.0 L444.0,156.0"/>
+<path class="e" d="M170.0,185.0 L156.0,185.0"/>
+<path class="e" d="M482.0,156.0 L482.0,134.0 L144.0,134.0 L144.0,156.0"/>
+<path class="e" d="M594.0,214.0 L594.0,266.0 L632.0,266.0 L632.0,290.0"/>
+<path class="e" d="M932.0,156.0 L932.0,128.0 L744.0,128.0 L744.0,156.0"/>
+<path class="e" d="M988.0,290.0 L988.0,214.0"/>
+<path class="e" d="M782.0,290.0 L782.0,272.0 L144.0,272.0 L144.0,214.0"/>
+<path class="e2" d="M156.0,185.0 L158.0,185.0 L158.0,400.0 L88.0,400.0 L88.0,410.0"/>
+<path class="e" d="M88.0,348.0 L88.0,410.0"/>
+<path class="e" d="M632.0,348.0 L632.0,358.0 L144.0,358.0 L144.0,410.0"/>
+<path class="e" d="M482.0,348.0 L482.0,364.0 L294.0,364.0 L294.0,410.0"/>
+<path class="e2" d="M306.0,439.0 L320.0,439.0"/>
+<path class="e" d="M1125.0,78.0 L1125.0,56.0"/>
+<path class="e" d="M156.0,319.0 L163.0,319.0 L163.0,500.0 L88.0,500.0 L88.0,510.0"/>
+<path class="e" d="M456.0,185.0 L459.0,185.0 L459.0,500.0 L388.0,500.0 L388.0,510.0"/>
+<path class="e" d="M770.0,319.0 L763.0,319.0 L763.0,500.0 L838.0,500.0 L838.0,510.0"/>
+<path class="e" d="M906.0,319.0 L913.0,319.0 L913.0,500.0 L988.0,500.0 L988.0,510.0"/>
+<path class="e" d="M1056.0,319.0 L1063.0,319.0 L1063.0,500.0 L1138.0,500.0 L1138.0,510.0"/>
+<path class="e" d="M156.0,185.0 L158.0,185.0 L158.0,580.0 L88.0,580.0 L88.0,600.0"/>
+<path class="e" d="M306.0,185.0 L316.0,185.0 L316.0,575.0 L238.0,575.0 L238.0,600.0"/>
+<path class="e" d="M456.0,185.0 L459.0,185.0 L459.0,590.0 L388.0,590.0 L388.0,600.0"/>
+<path class="e" d="M456.0,185.0 L459.0,185.0 L459.0,580.0 L538.0,580.0 L538.0,600.0"/>
+<path class="e" d="M456.0,185.0 L459.0,185.0 L459.0,570.0 L688.0,570.0 L688.0,600.0"/>
+<path class="e" d="M606.0,439.0 L613.0,439.0 L613.0,575.0 L838.0,575.0 L838.0,600.0" stroke-dasharray="4 3"/>
+<path class="e" d="M1056.0,185.0 L1063.0,185.0 L1063.0,585.0 L988.0,585.0 L988.0,600.0"/>
+<path class="e" d="M170.0,319.0 L163.0,319.0 L163.0,665.0 L238.0,665.0 L238.0,680.0"/>
+<path class="e" d="M320.0,319.0 L313.0,319.0 L313.0,665.0 L388.0,665.0 L388.0,680.0"/>
+<path class="e" d="M470.0,319.0 L463.0,319.0 L463.0,665.0 L538.0,665.0 L538.0,680.0"/>
+<rect x="540" y="14" width="220" height="42" rx="8" fill="#eef2f7" stroke="#5b6b82" stroke-width="1.5"/>
+<text class="t" x="650.0" y="32.0" text-anchor="middle">src/app.py</text>
+<text class="s" x="650.0" y="48.0" text-anchor="middle">entry point</text>
+<rect x="1040" y="14" width="170" height="42" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text class="t" x="1125.0" y="32.0" text-anchor="middle">tasks.sqlite3</text>
+<text class="s" x="1125.0" y="48.0" text-anchor="middle">tasks (written by src/ui)</text>
+<rect x="20" y="78" width="1260" height="52" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+<text class="t" x="650.0" y="101.0" text-anchor="middle">src/ui</text>
+<text class="s" x="650.0" y="117.0" text-anchor="middle">PySide6 / Qt front end</text>
+<rect x="20" y="156" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="88.0" y="182.0" text-anchor="middle">src/search</text>
+<text class="s" x="88.0" y="198.0" text-anchor="middle">IMAP</text>
+<rect x="170" y="156" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="238.0" y="182.0" text-anchor="middle">src/send</text>
+<text class="s" x="238.0" y="198.0" text-anchor="middle">SMTP</text>
+<rect x="320" y="156" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="388.0" y="182.0" text-anchor="middle">src/calendar</text>
+<text class="s" x="388.0" y="198.0" text-anchor="middle">Google, CalDAV, ICS</text>
+<rect x="470" y="156" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="538.0" y="182.0" text-anchor="middle">src/cleanup</text>
+<text class="s" x="538.0" y="198.0" text-anchor="middle">spam scoring</text>
+<rect x="620" y="156" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="688.0" y="182.0" text-anchor="middle">src/rules</text>
+<text class="s" x="688.0" y="198.0" text-anchor="middle">mail rules engine</text>
+<rect x="770" y="156" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="838.0" y="182.0" text-anchor="middle">src/export</text>
+<text class="s" x="838.0" y="198.0" text-anchor="middle">mbox / EML archive</text>
+<rect x="920" y="156" width="136" height="58" rx="8" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.5"/>
+<text class="t" x="988.0" y="182.0" text-anchor="middle">src/ai</text>
+<text class="s" x="988.0" y="198.0" text-anchor="middle">AI + embeddings</text>
+<rect x="1070" y="156" width="136" height="58" rx="8" fill="#eef2f7" stroke="#5b6b82" stroke-width="1.5"/>
+<text class="t" x="1138.0" y="182.0" text-anchor="middle">mcp_server/</text>
+<text class="s" x="1138.0" y="198.0" text-anchor="middle">read-only MCP</text>
+<rect x="20" y="290" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="88.0" y="316.0" text-anchor="middle">src/contacts</text>
+<text class="s" x="88.0" y="332.0" text-anchor="middle">CardDAV, harvested</text>
+<rect x="170" y="290" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="238.0" y="316.0" text-anchor="middle">src/clickup</text>
+<text class="s" x="238.0" y="332.0" text-anchor="middle">task sync</text>
+<rect x="320" y="290" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="388.0" y="316.0" text-anchor="middle">src/crypto</text>
+<text class="s" x="388.0" y="332.0" text-anchor="middle">PGP / S/MIME</text>
+<rect x="470" y="290" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="538.0" y="316.0" text-anchor="middle">src/messages</text>
+<text class="s" x="538.0" y="332.0" text-anchor="middle">Texts on this Mac</text>
+<rect x="620" y="290" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="688.0" y="316.0" text-anchor="middle">src/settings</text>
+<text class="s" x="688.0" y="332.0" text-anchor="middle">settings bundle</text>
+<rect x="770" y="290" width="136" height="58" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text class="t" x="838.0" y="316.0" text-anchor="middle">src/cache</text>
+<text class="s" x="838.0" y="332.0" text-anchor="middle">local index (FTS5)</text>
+<rect x="920" y="290" width="136" height="58" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+<text class="t" x="988.0" y="316.0" text-anchor="middle">embed_index.py</text>
+<text class="s" x="988.0" y="332.0" text-anchor="middle">vector index</text>
+<rect x="20" y="410" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="88.0" y="436.0" text-anchor="middle">src/accounts</text>
+<text class="s" x="88.0" y="452.0" text-anchor="middle">account profiles</text>
+<rect x="170" y="410" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="238.0" y="436.0" text-anchor="middle">src/diagnostics</text>
+<text class="s" x="238.0" y="452.0" text-anchor="middle">logs, bundle</text>
+<rect x="320" y="410" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="388.0" y="436.0" text-anchor="middle">src/telemetry</text>
+<text class="s" x="388.0" y="452.0" text-anchor="middle">counters, timers</text>
+<rect x="470" y="410" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="538.0" y="436.0" text-anchor="middle">src/secrets</text>
+<text class="s" x="538.0" y="452.0" text-anchor="middle">Keychain wrapper</text>
+<rect x="620" y="410" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="688.0" y="436.0" text-anchor="middle">src/net_ssl.py</text>
+<text class="s" x="688.0" y="452.0" text-anchor="middle">TLS context</text>
+<rect x="770" y="410" width="136" height="58" rx="8" fill="#ecfdf5" stroke="#047857" stroke-width="1.5"/>
+<text class="t" x="838.0" y="436.0" text-anchor="middle">release_notes.py</text>
+<text class="s" x="838.0" y="452.0" text-anchor="middle">in-app notes</text>
+<rect x="20" y="510" width="136" height="50" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text class="t" x="88.0" y="532.0" text-anchor="middle">contacts.sqlite3</text>
+<text class="s" x="88.0" y="548.0" text-anchor="middle">contacts store</text>
+<rect x="320" y="510" width="136" height="50" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text class="t" x="388.0" y="532.0" text-anchor="middle">calendar.db</text>
+<text class="s" x="388.0" y="548.0" text-anchor="middle">events, sync state</text>
+<rect x="770" y="510" width="136" height="50" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text class="t" x="838.0" y="532.0" text-anchor="middle">mail_cache</text>
+<text class="s" x="838.0" y="548.0" text-anchor="middle">message summaries</text>
+<rect x="920" y="510" width="136" height="50" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text class="t" x="988.0" y="532.0" text-anchor="middle">search_index</text>
+<text class="s" x="988.0" y="548.0" text-anchor="middle">FTS5 index</text>
+<rect x="1070" y="510" width="136" height="50" rx="8" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+<text class="t" x="1138.0" y="532.0" text-anchor="middle">embed_index</text>
+<text class="s" x="1138.0" y="548.0" text-anchor="middle">vectors</text>
+<rect x="20" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="88.0" y="622.0" text-anchor="middle">IMAP server</text>
+<text class="s" x="88.0" y="638.0" text-anchor="middle">mail (read)</text>
+<rect x="170" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="238.0" y="622.0" text-anchor="middle">SMTP server</text>
+<text class="s" x="238.0" y="638.0" text-anchor="middle">mail (send)</text>
+<rect x="320" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="388.0" y="622.0" text-anchor="middle">Google APIs</text>
+<text class="s" x="388.0" y="638.0" text-anchor="middle">calendar, OAuth</text>
+<rect x="470" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="538.0" y="622.0" text-anchor="middle">CalDAV server</text>
+<text class="s" x="538.0" y="638.0" text-anchor="middle">calendar sync</text>
+<rect x="620" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="688.0" y="622.0" text-anchor="middle">ICS feeds</text>
+<text class="s" x="688.0" y="638.0" text-anchor="middle">read-only subscriptions</text>
+<rect x="770" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="838.0" y="622.0" text-anchor="middle">macOS Keychain</text>
+<text class="s" x="838.0" y="638.0" text-anchor="middle">via /usr/bin/security</text>
+<rect x="920" y="600" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="988.0" y="622.0" text-anchor="middle">AI providers</text>
+<text class="s" x="988.0" y="638.0" text-anchor="middle">Anthropic, OpenAI, Gemini</text>
+<rect x="170" y="680" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="238.0" y="702.0" text-anchor="middle">ClickUp API</text>
+<text class="s" x="238.0" y="718.0" text-anchor="middle">task sync (HTTPS)</text>
+<rect x="320" y="680" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="388.0" y="702.0" text-anchor="middle">WKD key servers</text>
+<text class="s" x="388.0" y="718.0" text-anchor="middle">PGP key lookup (HTTPS)</text>
+<rect x="470" y="680" width="136" height="50" rx="8" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+<text class="t" x="538.0" y="702.0" text-anchor="middle">Google Messages web</text>
+<text class="s" x="538.0" y="718.0" text-anchor="middle">messages.google.com</text>
+<text class="lbl" x="20" y="766">Solid arrow = Python import (A imports B) or a package reading or writing a store or service. Dashed = subprocess call. Backend never imports src/ui.</text>
+<text class="lbl" x="20" y="786">Source: docs/architecture.py. Arrows are checked against the code by --check (BRAV-98).</text>
+</svg>
